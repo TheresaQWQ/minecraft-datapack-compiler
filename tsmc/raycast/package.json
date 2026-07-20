@@ -1,0 +1,19 @@
+{
+  "name": "@tsmc/raycast",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Minecraft Ray Collision Detector (MRCD) 算法的 tsmc 源语言移植——精确的原版射线碰撞检测。",
+  "dependencies": {
+    "@mc-compiler/stdlib": "workspace:*"
+  },
+  "main": "./src/index.ts",
+  "tsmc": {
+    "entry": "./src/index.ts",
+    "namespace": "raycast",
+    "description": "Ray Collision Detector (ported from MRCD to tsmc)",
+    "packName": "raycast",
+    "prefix": "raycast",
+    "output": "./dist"
+  }
+}

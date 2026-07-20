@@ -1,0 +1,23 @@
+{
+  "name": "@mc-compiler/monorepo",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -b",
+    "clean": "tsc -b --clean",
+    "typecheck": "pnpm --recursive typecheck",
+    "compile": "node packages/cli/dist/cli.js",
+    "cli": "node packages/cli/dist/cli.js",
+    "test": "pnpm cli --root ./test",
+    "dev": "pnpm cli --root ./dev",
+    "verify": "node test/assetpack/basic.mjs && node test/capabilities/closure.mjs && node test/item/basic.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  },
+  "engines": {
+    "node": ">=20",
+    "pnpm": ">=10"
+  }
+}

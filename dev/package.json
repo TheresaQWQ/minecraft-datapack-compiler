@@ -1,0 +1,18 @@
+{
+  "name": "tsmc-dev",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@mc-compiler/stdlib": "workspace:*",
+    "@tsmc/raycast": "workspace:*"
+  },
+  "tsmc": {
+    "entry": "./src/index.ts",
+    "namespace": "dev",
+    "description": "使用自定义物品发射射线：粒子 + 破坏方块 / 伤害生物",
+    "packName": "dev_raycast",
+    "prefix": "dev",
+    "output": "./dist"
+  }
+}

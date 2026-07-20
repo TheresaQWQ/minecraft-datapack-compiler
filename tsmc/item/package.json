@@ -1,0 +1,19 @@
+{
+  "name": "@tsmc/item",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "纯 tsmc 库：用 new Item({ ... }) 声明式注册自定义物品（右键 / 持有回调 + 自定义纹理模型）。",
+  "dependencies": {
+    "@mc-compiler/stdlib": "workspace:*"
+  },
+  "main": "./src/index.ts",
+  "tsmc": {
+    "entry": "./src/index.ts",
+    "namespace": "item",
+    "description": "Custom item API demo (pure tsmc library)",
+    "packName": "item_demo",
+    "prefix": "item",
+    "output": "./dist"
+  }
+}

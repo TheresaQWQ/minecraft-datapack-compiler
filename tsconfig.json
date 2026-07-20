@@ -1,0 +1,10 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./packages/backend" },
+    { "path": "./packages/cli" },
+    { "path": "./packages/ir" },
+    { "path": "./packages/parser" },
+    { "path": "./packages/stdlib" }
+  ]
+}
